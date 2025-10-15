@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "post1",
+      "description": "A person writing in a notebook on a wooden desk.",
+      "imageUrl": "https://picsum.photos/seed/blog1/1200/800",
+      "imageHint": "writing desk"
+    },
+    {
+      "id": "post2",
+      "description": "An old-fashioned typewriter on a clean background.",
+      "imageUrl": "https://picsum.photos/seed/blog2/1200/800",
+      "imageHint": "typewriter vintage"
+    },
+    {
+      "id": "post3",
+      "description": "A stack of classic books.",
+      "imageUrl": "https://picsum.photos/seed/blog3/1200/800",
+      "imageHint": "books library"
+    },
+    {
+      "id": "post4",
+      "description": "A modern laptop open on a minimalist desk.",
+      "imageUrl": "https://picsum.photos/seed/blog4/1200/800",
+      "imageHint": "laptop desk"
+    },
+    {
+      "id": "post5",
+      "description": "Close-up of a fountain pen nib.",
+      "imageUrl": "https://picsum.photos/seed/blog5/1200/800",
+      "imageHint": "fountain pen"
+    }
+  ]
 }
